@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0d1626">
+<meta name="description" content="Rotimi Akinrinde — AI/ML Engineer, Data Scientist and Financial Technology Specialist. Portfolio of machine learning, financial analytics and blockchain intelligence work.">
+<meta property="og:title" content="Rotimi Akinrinde — Studio Portfolio">
+<meta property="og:description" content="Engineering intelligent systems and turning complex data into useful decisions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235148e5'/%3E%3Ccircle cx='23' cy='23' r='4' fill='%2327d5c0'/%3E%3C/svg%3E">
+<title>Rotimi Akinrinde — Studio Portfolio</title>
+<script>
+(function(){var d=document.documentElement;try{var t=localStorage.getItem('portfolio-theme');d.setAttribute('data-theme',t==='light'?'light':'dark');}catch(e){d.setAttribute('data-theme','dark');}})();
+</script>
+<style>
+:root{
+  --bg:#0d1626; --bg-2:#0a1220; --surface:#121f33; --surface-2:#16263d;
+  --text:#f4f7fc; --muted:#b8c4d6; --faint:#9fb0c7;
+  --line:rgba(184,196,214,.16); --line-strong:rgba(184,196,214,.3);
+  --teal:#27d5c0; --indigo:#5148e5; --indigo-text:#8f87ff;
+  --header-bg:rgba(13,22,38,.92); --badge-bg:rgba(255,255,255,.05);
+  --lab-bg:rgba(18,31,51,.88); --lab-shadow:0 28px 64px rgba(2,8,23,.5);
+  --chart-line:rgba(184,196,214,.09); --chart-tint:rgba(255,255,255,.015);
+  --stub:rgba(184,196,214,.35); --selection:#0d1626;
+  --grid-minor:rgba(39,213,192,.10); --grid-major:rgba(39,213,192,.22); --scrim:rgba(13,22,38,.72);
+  color-scheme:dark;
+  --max:1160px; --gutter:clamp(20px,5vw,56px);
+  --sans:"Avenir Next",Avenir,"Segoe UI",ui-sans-serif,system-ui,-apple-system,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+}
+html[data-theme="light"]{
+  --bg:#f4f7fb; --bg-2:#e9eff6; --surface:#ffffff; --surface-2:#eef3f9;
+  --text:#0d1626; --muted:#32435c; --faint:#40536c;
+  --line:rgba(13,22,38,.16); --line-strong:rgba(13,22,38,.36);
+  --teal:#075e53; --indigo:#5148e5; --indigo-text:#3730b8;
+  --header-bg:rgba(244,247,251,.92); --badge-bg:rgba(13,22,38,.04);
+  --lab-bg:rgba(255,255,255,.94); --lab-shadow:0 28px 56px rgba(13,22,38,.14);
+  --chart-line:rgba(13,22,38,.1); --chart-tint:rgba(13,22,38,.02);
+  --stub:rgba(13,22,38,.32); --selection:#ffffff;
+  --grid-minor:rgba(7,94,83,.11); --grid-major:rgba(7,94,83,.22); --scrim:rgba(244,247,251,.78);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--bg);color:var(--text);transition:background .25s ease,color .25s ease;font-family:var(--sans);font-size:17px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit;text-decoration:none}
+button,a{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+::selection{background:var(--teal);color:var(--selection)}
+.wrap{width:min(100% - 2*var(--gutter),var(--max));margin-inline:auto}
+h1,h2,h3{letter-spacing:-.045em;line-height:1.08;margin:0;font-weight:760}
+p{margin:0}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:30;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:blur(14px);transition:background .25s ease}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative}
+.brand{display:inline-flex;align-items:center;gap:11px;font-weight:760;letter-spacing:-.03em;min-height:44px}
+.brand-tile{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--indigo);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.02em}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-size:.9rem;color:var(--muted);margin-inline:auto}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;transition:color .2s ease}
+.nav-links a:hover,.nav-links a[aria-current="location"]{color:var(--text)}
+.nav-actions{display:flex;align-items:center;gap:12px;margin-left:auto}
+.nav-cta{display:inline-flex;align-items:center;background:var(--indigo);color:#fff;font-weight:700;font-size:.9rem;border-radius:999px;padding:0 19px;min-height:44px;white-space:nowrap;transition:background .2s ease}
+.nav-cta:hover{background:#4037d4;color:#fff}
+.theme-toggle{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line-strong);background:transparent;color:var(--text);cursor:pointer;transition:border-color .2s ease,background .2s ease}
+.theme-toggle:hover{border-color:var(--teal)}
+.theme-toggle svg{width:20px;height:20px;display:block}
+.theme-toggle .icon-moon{display:none}
+html[data-theme="light"] .theme-toggle .icon-sun{display:none}
+html[data-theme="light"] .theme-toggle .icon-moon{display:block}
+.menu-btn{display:none;background:transparent;color:var(--text);border:1px solid var(--line-strong);border-radius:9px;min-width:44px;min-height:44px;font-size:1.15rem;cursor:pointer}
+
+/* Buttons */
+.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.button:hover{transform:translateY(-2px)}
+.button-primary{background:var(--indigo);color:#fff}
+.button-primary:hover{background:#4037d4}
+.button-secondary{border-color:var(--line-strong);color:var(--text);background:transparent}
+.button-secondary:hover{border-color:var(--teal)}
+
+/* Hero */
+.hero{--par-x:0px;--par-y:0px;--gx:50%;--gy:40%;position:relative;overflow:hidden;background:transparent;transition:background .35s ease;padding:clamp(64px,8vw,104px) 0 clamp(104px,9vw,124px);border-bottom:1px solid var(--line)}
+#dotfield{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transform:translate3d(var(--par-x),var(--par-y),0) scale(1.03);will-change:transform}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);gap:clamp(40px,6vw,80px);align-items:center}
+.role-badge{display:inline-flex;align-items:center;gap:9px;color:var(--text);font-size:.84rem;font-weight:650;background:var(--badge-bg);border:1px solid var(--line-strong);border-radius:999px;padding:8px 15px}
+.role-badge:before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;animation:role-beep 1.6s ease-in-out infinite}
+@keyframes role-beep{
+  0%{transform:scale(1);box-shadow:0 0 0 0 color-mix(in srgb,#22c55e 55%,transparent)}
+  50%{transform:scale(1.25);box-shadow:0 0 0 7px color-mix(in srgb,#22c55e 0%,transparent)}
+  100%{transform:scale(1);box-shadow:0 0 0 0 rgba(34,197,94,0)}
+}
+.hero h1{font-size:clamp(2.9rem,5.2vw,4.6rem);line-height:1.12;letter-spacing:-.055em;margin:24px 0 22px;max-width:640px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero .button-primary{background:var(--indigo);color:#fff}
+.hero .button-primary:hover{background:#4037d4}
+.hero .button-secondary:hover{border-color:var(--teal)}
+.hero-copy{color:var(--muted);font-size:1.08rem;line-height:1.68;max-width:600px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:34px;border-top:1px solid var(--line)}
+.hero-stat{padding:18px 18px 2px 0;min-width:0}
+.hero-stat + .hero-stat{padding-left:18px;border-left:1px solid var(--line)}
+.hero-stat strong{display:block;color:var(--text);font-size:clamp(1.05rem,1.7vw,1.28rem);letter-spacing:-.035em;line-height:1.18;margin-bottom:5px;overflow-wrap:anywhere}
+.hero-stat span{color:var(--muted);font-size:.82rem;line-height:1.5;display:block}
+
+
+/* Light hero: a deeper soft blue-grey ground (less glare than near-white)
+   with a gentle readability scrim veiling the dots behind the headline,
+   intro, stats and lab panel. The wave stays clear at the edges, in the
+   gap between the columns and along the lower band. Dark mode untouched. */
+html[data-theme="light"] .hero{background:linear-gradient(180deg,#e8eff7 0%,#dbe7f2 58%,#e4edf6 100%)}
+html[data-theme="light"] .hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 60% 74% at 29% 47%,rgba(250,252,255,.84) 0%,rgba(250,252,255,.64) 46%,rgba(250,252,255,0) 79%),
+    radial-gradient(ellipse 47% 64% at 80% 46%,rgba(250,252,255,.58) 0%,rgba(250,252,255,.34) 50%,rgba(250,252,255,0) 81%)}
+html[data-theme="light"] .hero-copy{color:#2c3d55}
+html[data-theme="light"] .hero-stat span{color:#33455e}
+html[data-theme="light"] .hero-stats{border-top-color:rgba(13,22,38,.28)}
+html[data-theme="light"] .hero-stat + .hero-stat{border-left-color:rgba(13,22,38,.24)}
+html[data-theme="light"] .role-badge{background:rgba(255,255,255,.78);border-color:rgba(13,22,38,.34)}
+html[data-theme="light"] .hero .button-secondary{background:rgba(255,255,255,.62);border-color:rgba(13,22,38,.42)}
+html[data-theme="light"] .lab-scene{border-color:rgba(13,22,38,.3)}
+html[data-theme="light"] .lab-metric{background:#edf2f8;border-color:rgba(13,22,38,.2)}
+
+/* Light Experience: soft blue-grey ground so the white ledger tickets
+   read as cards instead of washing into the page, with firmer borders. */
+html[data-theme="light"] #experience{background:#eaf0f6}
+html[data-theme="light"] .ticket{background:#ffffff;border-color:rgba(13,22,38,.26);box-shadow:0 10px 28px rgba(13,22,38,.08)}
+html[data-theme="light"] .ticket.active{background:#e9f2f1;border-color:var(--teal);box-shadow:0 12px 30px rgba(7,94,83,.16)}
+html[data-theme="light"] .ticket small{border-top-color:rgba(13,22,38,.2)}
+html[data-theme="light"] .exp-detail{border-top-color:rgba(13,22,38,.24)}
+/* Pointer glow (desktop), lerped in JS */
+.hero-glow{position:absolute;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .45s ease;will-change:transform,opacity;
+  background:radial-gradient(circle,color-mix(in srgb,var(--teal) 8%,transparent) 0,color-mix(in srgb,var(--teal) 3%,transparent) 42%,transparent 70%);
+  transform:translate3d(var(--gx),var(--gy),0)}
+.hero.pointer-active .hero-glow{opacity:1}
+/* Systems-lab visual */
+.lab{position:relative}
+.lab-scene{border:1px solid var(--line-strong);border-radius:20px;background:var(--lab-bg);transition:background .35s ease;overflow:hidden;box-shadow:var(--lab-shadow)}
+.lab-top{height:46px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 17px;color:var(--faint);font-family:var(--mono);font-size:.68rem;letter-spacing:.1em}
+.lab-dots{display:flex;gap:5px}
+.lab-dots i{width:7px;height:7px;border-radius:50%;background:#41546f}
+.lab-dots i:first-child{background:var(--indigo)}
+.lab-body{padding:26px}
+.lab-label{font-family:var(--mono);font-size:.68rem;font-weight:700;letter-spacing:.14em;color:var(--teal)}
+.lab-title{font-size:1.42rem;letter-spacing:-.04em;font-weight:760;margin:10px 0 20px;line-height:1.2}
+.lab-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lab-metric{padding:14px 12px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px}
+.lab-metric b{display:block;color:var(--teal);font-size:1.12rem;letter-spacing:-.03em}
+.lab-metric span{font-size:.7rem;color:var(--muted)}
+.lab-chart{margin-top:16px;border:1px solid var(--line);border-radius:10px;background:repeating-linear-gradient(to bottom,var(--chart-tint) 0,var(--chart-tint) 31px,var(--chart-line) 32px);padding:12px}
+.lab-chart svg{width:100%;height:auto;display:block}
+.lab-chart svg path:nth-of-type(1){fill:#27d5c0}
+.lab-chart svg path:nth-of-type(2){stroke:#27d5c0}
+.lab-chart svg circle{fill:#27d5c0}
+.lab-float{position:absolute;right:14px;bottom:-18px;padding:12px 16px;background:var(--teal);transition:background .35s ease;color:var(--selection);border-radius:11px;font-size:.76rem;box-shadow:0 16px 32px rgba(2,8,23,.45)}
+.lab-float b{display:block;font-size:.92rem;letter-spacing:-.02em}
+
+/* Sections */
+.section{padding:clamp(80px,9vw,124px) 0}
+.section + .section{border-top:1px solid var(--line)}
+.eyebrow{display:block;color:var(--teal);font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+/* Section label headings: About / Work / Experience / Skills / Contact.
+   Each sits left-aligned directly above its whole section, with all
+   section content below it. */
+.section-label{font-size:.72rem;font-weight:800;letter-spacing:.1em;line-height:1.25;text-align:left;margin-bottom:clamp(24px,3vw,34px)}
+.section-head{max-width:680px;margin-bottom:clamp(40px,5vw,56px)}
+.section-head .section-label{margin-bottom:18px}
+.section-head h2{font-size:clamp(2.1rem,4vw,3.1rem)}
+.section-head p{color:var(--muted);margin-top:14px;max-width:580px;line-height:1.68}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);gap:clamp(40px,7vw,96px);align-items:start}
+.about-title{font-size:clamp(2.1rem,3.8vw,3.1rem)}
+.about-title .foundation{color:var(--teal)}
+.about-mark{margin-top:36px;border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--surface)}
+.about-mark .mono{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--faint)}
+.about-mark strong{display:block;font-size:1.3rem;letter-spacing:-.04em;margin:10px 0 4px}
+.about-mark strong em{font-style:normal;color:var(--muted)}
+.about-mark span{color:var(--muted);font-size:.9rem}
+.about-body p{color:var(--muted);line-height:1.78;margin-bottom:18px;max-width:640px}
+.about-body p:first-child{color:var(--text);font-size:1.2rem;font-weight:650;line-height:1.55}
+.capability-list{margin:36px 0 0;border-top:1px solid var(--line)}
+.capability-list .row{display:grid;grid-template-columns:minmax(180px,.85fr) 1.15fr;gap:12px 32px;padding:18px 0;border-bottom:1px solid var(--line)}
+.capability-list dt{font-weight:750;letter-spacing:-.02em}
+.capability-list dd{margin:0;color:var(--muted);font-size:.94rem;line-height:1.6}
+
+/* Work */
+.featured{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:8px}
+.featured-content{padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;align-items:flex-start}
+.project-kicker{font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.featured h3{font-size:clamp(1.9rem,3.2vw,2.7rem);margin:16px 0}
+.featured p{color:var(--muted);line-height:1.7;max-width:480px}
+.featured-art{background:var(--bg-2);display:flex;align-items:center;justify-content:center;padding:clamp(22px,3.4vw,40px);border-left:1px solid var(--line)}
+.featured-art svg{width:100%;max-width:480px;height:auto}
+.tool-line{font-family:var(--mono);font-size:.78rem;color:var(--faint);line-height:1.7;margin-top:22px}
+.project-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--indigo-text);font-weight:700;font-size:.92rem;margin-top:10px}
+.project-link:hover{color:var(--teal);text-decoration:underline;text-underline-offset:5px}
+.work-index{margin-top:26px}
+.index-row{display:grid;grid-template-columns:64px minmax(220px,.9fr) minmax(0,1.1fr);gap:14px 36px;padding:30px 0;border-top:1px solid var(--line);align-items:start}
+.index-row:last-child{border-bottom:1px solid var(--line)}
+.index-num{font-family:var(--mono);color:var(--teal);font-size:.95rem;font-weight:700;padding-top:6px}
+.index-row h3{font-size:1.42rem;margin:8px 0 4px}
+.index-row .project-kicker{color:var(--faint)}
+.index-row .desc{color:var(--muted);line-height:1.7;max-width:560px}
+.index-row .tool-line{margin-top:14px}
+.index-row .project-link{margin-top:2px}
+
+/* Experience — ledger tickets on a rail */
+.rail-scroll{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin;padding:6px 2px 18px;margin:0 -2px}
+.rail{display:grid;grid-template-columns:repeat(4,minmax(248px,1fr));gap:18px;min-width:min-content}
+.ticket{position:relative;text-align:left;display:flex;flex-direction:column;align-items:flex-start;min-height:212px;padding:24px 22px 20px 34px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);font-family:var(--sans);cursor:pointer;scroll-snap-align:start;transition:border-color .2s ease,background .2s ease,transform .2s ease}
+/* perforated stub edge */
+.ticket:before{content:"";position:absolute;left:16px;top:14px;bottom:14px;border-left:2px dashed var(--stub)}
+.ticket:after{content:"";position:absolute;left:11px;top:50%;width:11px;height:11px;margin-top:-6px;border-radius:50%;background:#22c55e;border:1px solid #22c55e}
+/* current role: beeping green dot */
+.ticket[data-role="analytics"]:after{animation:ticket-beep 1.6s ease-in-out infinite}
+@keyframes ticket-beep{
+  0%{transform:scale(1);box-shadow:0 0 0 0 rgba(34,197,94,.55)}
+  50%{transform:scale(1.25);box-shadow:0 0 0 7px rgba(34,197,94,0)}
+  100%{transform:scale(1);box-shadow:0 0 0 0 rgba(34,197,94,0)}
+}
+.ticket:hover{transform:translateY(-4px);border-color:var(--line-strong)}
+.ticket.active{border-color:var(--teal);background:var(--surface-2)}
+.ticket.active:before{border-left-color:var(--teal)}
+.ticket .t-meta{font-family:var(--mono);font-size:.68rem;font-weight:700;letter-spacing:.12em;color:var(--faint);margin-bottom:16px;display:flex;justify-content:space-between;gap:10px;width:100%}
+.ticket.active .t-meta{color:var(--teal)}
+.ticket strong{font-size:1.16rem;line-height:1.28;letter-spacing:-.03em;margin-bottom:5px}
+.ticket b{font-size:.92rem;color:var(--muted);font-weight:650;margin-bottom:auto}
+.ticket small{font-family:var(--mono);font-size:.72rem;color:var(--faint);line-height:1.55;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);width:100%}
+.exp-detail{display:grid;grid-template-columns:minmax(260px,.95fr) 1.05fr;gap:28px 56px;padding:32px 0 0;margin-top:14px;border-top:1px solid var(--line)}
+.exp-detail h3{font-size:1.45rem;margin:10px 0 8px}
+.exp-detail h3 span{color:var(--muted);font-weight:550}
+.exp-detail .meta{font-family:var(--mono);font-size:.78rem;color:var(--faint);letter-spacing:.06em}
+.exp-detail ul{margin:0;padding-left:19px;color:var(--muted);line-height:1.72}
+.exp-detail li+li{margin-top:9px}
+.exp-detail li::marker{color:var(--teal)}
+
+/* Skills — definition list */
+.skills-list{margin:0;border-top:1px solid var(--line)}
+.skills-list .row{display:grid;grid-template-columns:minmax(220px,.8fr) 1.2fr;gap:10px 40px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.skills-list dt{color:var(--muted);font-size:.95rem;font-weight:600}
+.skills-list dd{margin:0;font-size:1.06rem;letter-spacing:-.015em;line-height:1.6}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(44px,7vw,100px);align-items:start}
+.contact-copy h2{font-size:clamp(2.3rem,4.2vw,3.4rem)}
+.contact-copy>p{color:var(--muted);line-height:1.72;max-width:440px;margin:18px 0 30px}
+.contact-links{max-width:460px}
+.contact-links a{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:52px;padding:12px 0;border-top:1px solid var(--line);font-size:.92rem}
+.contact-links a:last-child{border-bottom:1px solid var(--line)}
+.contact-links strong{font-weight:700}
+.contact-links span{color:var(--indigo-text);text-align:right;overflow-wrap:anywhere}
+.contact-links a:hover strong,.contact-links a:hover span,.contact-links a:focus-visible strong,.contact-links a:focus-visible span{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.contact-links a.contact-single{justify-content:flex-start;font-weight:650}
+.contact-links a.contact-single:hover,.contact-links a.contact-single:focus-visible{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.contact-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.contact-form{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,32px);display:grid;gap:18px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.contact-form label{display:grid;gap:8px;font-size:.86rem;font-weight:650}
+.contact-form input,.contact-form textarea{width:100%;min-width:0;font:inherit;font-size:.94rem;color:var(--text);background:var(--bg-2);border:1px solid var(--line-strong);border-radius:10px;padding:13px 14px}
+.contact-form input{min-height:50px}
+.contact-form textarea{resize:vertical;min-height:132px}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:var(--faint)}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--teal);outline:3px solid rgba(39,213,192,.25);outline-offset:1px}
+.message-field{display:grid;gap:6px}
+.char-counter{justify-self:end;font-family:var(--mono);font-size:.78rem;color:var(--faint);line-height:1.4}
+.form-foot{display:flex;align-items:center;justify-content:flex-end;gap:16px;flex-wrap:wrap}
+
+html[data-theme="light"] .lab-chart svg path:nth-of-type(1){fill:#075e53}
+html[data-theme="light"] .lab-chart svg path:nth-of-type(2){stroke:#075e53}
+html[data-theme="light"] .lab-chart svg circle{fill:#075e53}
+html[data-theme="light"] .featured-art svg>g:first-child{stroke:#b9c6d8}
+html[data-theme="light"] .featured-art svg text{fill:#40536c}
+html[data-theme="light"] .featured-art svg>g:nth-of-type(2){fill:#075e53}
+html[data-theme="light"] .featured-art svg>g:nth-of-type(3){fill:#5148e5}
+html[data-theme="light"] .featured-art svg>g:nth-of-type(4){stroke:#5148e5}
+
+/* Footer */
+.footer{border-top:1px solid var(--line);padding:26px 0 38px;color:var(--faint);font-size:.84rem;display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap}
+.footer a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px}
+.footer a:hover{color:var(--teal)}
+.footer .version-line a{display:inline;min-height:0;color:var(--text);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.footer .version-line a:hover{color:var(--teal)}
+.footer .replay-entrance{background:none;border:0;padding:0;font:inherit;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;min-height:44px}
+.footer .replay-entrance:hover{color:var(--teal)}
+
+/* Entrance caption, shown as the lights come up */
+.entrance-caption{position:absolute;left:0;right:0;bottom:11%;text-align:center;padding:0 24px;color:#b8c4d6;font-size:.95rem;letter-spacing:.01em;opacity:0;pointer-events:none}
+.entrance-caption em{font-style:normal;color:#27d5c0}
+body.entrance-locked{overflow:hidden}
+
+/* Lights up — the locked studio entrance. The studio before
+   the shoot: near-black, a spotlight cone sweeps in from above
+   and settles over the headline while the dark lifts and the
+   hero (wave first, then copy) fades up as if the rig is
+   warming. ~1.7s. Plays on load in this preview and when
+   arriving from The Ledger via ?enter=studio (the parameter is
+   cleaned from the URL); the footer replays it. Click or any
+   key skips; reduced motion never sees it. */
+.studio-lights{position:fixed;inset:0;z-index:100;overflow:hidden;visibility:hidden;pointer-events:none}
+.studio-lights.playing{visibility:visible;pointer-events:auto;animation:entrance-done .01s linear 1.78s forwards}
+@keyframes entrance-done{to{visibility:hidden;pointer-events:none}}
+.studio-lights .lights-dark{position:absolute;inset:0;background:radial-gradient(ellipse 90% 75% at 50% 42%,#081120 0%,#02060d 72%);opacity:1}
+.studio-lights.playing .lights-dark{animation:lights-lift 1.7s ease-out forwards}
+@keyframes lights-lift{0%,26%{opacity:1}58%{opacity:.72}84%{opacity:.28}100%{opacity:0}}
+.studio-lights .spot-cone{position:absolute;top:-12%;left:16%;width:min(380px,72vw);height:124%;transform-origin:50% 0;opacity:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(184,255,244,.34) 0%,rgba(39,213,192,.15) 46%,rgba(39,213,192,.04) 78%,transparent 96%);
+  clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);filter:blur(16px);mix-blend-mode:screen}
+.studio-lights.playing .spot-cone{animation:spot-sweep 1.7s cubic-bezier(.4,0,.25,1) forwards}
+@keyframes spot-sweep{
+  0%{opacity:0;transform:rotate(-19deg)}
+  16%{opacity:1}
+  44%{transform:rotate(9deg);opacity:.95}
+  68%{transform:rotate(-2deg);opacity:.7}
+  100%{transform:rotate(0deg);opacity:0}}
+.studio-lights .spot-source{position:absolute;top:-26px;left:calc(16% + min(190px,36vw));width:64px;height:64px;margin-left:-32px;border-radius:50%;opacity:0;pointer-events:none;
+  background:radial-gradient(circle,#eafffb 0%,rgba(184,255,244,.75) 26%,rgba(39,213,192,.28) 55%,transparent 72%);filter:blur(4px);mix-blend-mode:screen}
+.studio-lights.playing .spot-source{animation:spot-source 1.7s ease-out forwards}
+@keyframes spot-source{0%{opacity:0}14%{opacity:1}52%{opacity:.85}100%{opacity:0}}
+.studio-lights .spot-pool{position:absolute;left:6%;top:30%;width:min(640px,88vw);height:52%;border-radius:50%;opacity:0;pointer-events:none;
+  background:radial-gradient(ellipse at center,rgba(184,255,244,.26) 0%,rgba(39,213,192,.11) 48%,transparent 72%);filter:blur(22px);mix-blend-mode:screen;transform:scale(.55)}
+.studio-lights.playing .spot-pool{animation:spot-pool 1.7s ease-out forwards}
+@keyframes spot-pool{0%,18%{opacity:0;transform:scale(.55)}46%{opacity:1;transform:scale(.92)}74%{opacity:.65;transform:scale(1.08)}100%{opacity:0;transform:scale(1.22)}}
+.studio-lights.playing .entrance-caption{animation:lights-caption 1.7s ease-out forwards}
+@keyframes lights-caption{0%,30%{opacity:0}48%{opacity:1}68%{opacity:1}86%,100%{opacity:0}}
+.studio-lights.skipped,.studio-lights.done{display:none}
+/* headline and wave fade up under the lifting dark */
+body.entrance-lights .hero-grid{animation:lights-hero 1.7s ease-out forwards}
+@keyframes lights-hero{0%,22%{opacity:.12;transform:translateY(12px)}58%{opacity:.72}100%{opacity:1;transform:translateY(0)}}
+body.entrance-lights #dotfield{animation:lights-wave 1.7s ease-out forwards}
+@keyframes lights-wave{0%,14%{opacity:.06}52%{opacity:.55}100%{opacity:1}}
+
+@media(prefers-reduced-motion:reduce){
+  .studio-lights,.footer .replay-entrance{display:none}
+}
+
+@media(max-width:920px){
+  /* Stacked hero: scrim follows the text block, then the lab panel */
+  html[data-theme="light"] .hero::after{background:
+    radial-gradient(ellipse 96% 46% at 50% 27%,rgba(250,252,255,.86) 0%,rgba(250,252,255,.66) 48%,rgba(250,252,255,0) 82%),
+    radial-gradient(ellipse 92% 40% at 50% 79%,rgba(250,252,255,.52) 0%,rgba(250,252,255,.3) 52%,rgba(250,252,255,0) 84%)}
+  .brand-name{display:none}
+  .nav-links{gap:18px}
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .lab{max-width:620px}
+  .featured{grid-template-columns:1fr}
+  .featured-art{border-left:0;border-top:1px solid var(--line)}
+  .index-row{grid-template-columns:48px 1fr}
+  .index-row .desc-wrap{grid-column:2}
+  .exp-detail{grid-template-columns:1fr;gap:20px}
+}
+@media(max-width:640px){
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+  .nav-links{display:none;position:absolute;top:72px;left:calc(-1*var(--gutter));right:calc(-1*var(--gutter));background:var(--bg);padding:10px var(--gutter) 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:2px}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:6px 0}
+  .nav{gap:12px}
+  .nav-actions{gap:9px}
+  .nav-cta{padding:0 15px}
+  .hero{padding-top:52px}
+  .hero h1{font-size:clamp(2.6rem,11.5vw,3.4rem)}
+  .hero-stats{margin-top:28px}
+  .hero-stat{padding:16px 12px 2px 0}
+  .hero-stat + .hero-stat{padding-left:12px}
+  .hero-stat strong{font-size:.98rem}
+  .hero-stat span{font-size:.78rem;line-height:1.45}
+  .lab-body{padding:20px}
+  .lab-float{position:static;margin-top:14px;display:inline-block}
+  .capability-list .row,.skills-list .row{grid-template-columns:1fr;gap:6px}
+  .index-row{grid-template-columns:40px 1fr;gap:10px 16px;padding:26px 0}
+  .form-row{grid-template-columns:1fr}
+  .form-foot{flex-direction:column;align-items:flex-start}
+  .rail{grid-template-columns:repeat(4,minmax(236px,1fr))}
+}
+@media(max-width:520px){
+  .brand-name{display:none}
+  .nav-cta{padding:0 13px;font-size:.86rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+  .button:hover,.ticket:hover{transform:none}
+  .ticket[data-role="analytics"]:after{animation:none}
+  .role-badge:before{animation:none}
+}
+</style>
+</head>
+<body class="entrance-lights">
+<div class="studio-lights playing" id="studio-lights" aria-hidden="true">
+  <div class="lights-dark"></div>
+  <div class="spot-pool"></div>
+  <div class="spot-cone"></div>
+  <div class="spot-source"></div>
+  <p class="entrance-caption">Audited in ink. <em>Built in light.</em></p>
+</div>
+<header class="site-header"><div class="wrap nav">
+  <a class="brand" href="#top" aria-label="Rotimi Akinrinde portfolio home"><span class="brand-tile" aria-hidden="true">RA</span><span class="brand-name">Rotimi Akinrinde</span></a>
+  <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+    <a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <a class="nav-cta" href="#contact">Let&rsquo;s talk</a>
+  </div>
+  <button class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+</div></header>
+
+<main id="top">
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <canvas id="dotfield" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="role-badge">AI / Data / Financial Technology</span>
+        <h1 id="hero-title">I build <em>data</em> <em>systems</em> for better decisions.</h1>
+        <p class="hero-copy">5+ years across finance, data science and AI/ML, building intelligent systems that monitor transactions, surface risk and turn complex financial data into clear decisions. I design and implement machine learning models, data pipelines and AI solutions that make financial work faster, safer and easier to act on.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work &#8600;</a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>Finance + AI</strong><span>Across finance, analytics and technology</span></div>
+          <div class="hero-stat"><strong>Risk-aware ML</strong><span>Fraud and anomaly detection in noisy blockchain data</span></div>
+          <div class="hero-stat"><strong>Decision-ready</strong><span>Risk scoring grounded in financial analysis</span></div>
+        </div>
+      </div>
+      <div class="lab" aria-label="Illustration of an analytical workspace and machine learning dashboard">
+        <div class="lab-scene">
+          <div class="lab-top"><span class="lab-dots"><i></i><i></i><i></i></span><span>ROTIMI / SYSTEMS LAB</span><span>LIVE WORKSPACE</span></div>
+          <div class="lab-body">
+            <div class="lab-label">ANALYTICS OVERVIEW / 01</div>
+            <div class="lab-title">From raw signals to reliable decisions.</div>
+            <div class="lab-metrics">
+              <div class="lab-metric"><b>ML</b><span>Model systems</span></div>
+              <div class="lab-metric"><b>DATA</b><span>Engineering</span></div>
+              <div class="lab-metric"><b>RISK</b><span>Decision science</span></div>
+            </div>
+            <div class="lab-chart">
+              <svg viewBox="0 0 460 120" role="img" aria-label="Illustrative analytical signal chart">
+                <path d="M8 95 C40 88 48 82 74 86 S112 48 143 60 S184 75 211 44 S252 53 278 36 S315 56 345 22 S392 37 452 8 L452 112 L8 112Z" fill="#27d5c0" opacity=".08"/>
+                <path d="M8 95 C40 88 48 82 74 86 S112 48 143 60 S184 75 211 44 S252 53 278 36 S315 56 345 22 S392 37 452 8" fill="none" stroke="#27d5c0" stroke-width="4" stroke-linecap="round"/>
+                <g fill="#27d5c0"><circle cx="143" cy="60" r="4"/><circle cx="278" cy="36" r="4"/><circle cx="345" cy="22" r="4"/></g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="lab-float"><b>Build &middot; Evaluate &middot; Improve</b><span>Systems designed for real decisions</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <span class="eyebrow section-label">About</span>
+    <div class="about-grid">
+    <div>
+      <h2 class="about-title" id="about-title">Analytical thinking.<br>Engineering practice.<br><span class="foundation">Financial perspective.</span></h2>
+      <div class="about-mark">
+        <span class="mono">WORKING GROUND</span>
+        <strong>Finance <em>/</em> Data <em>/</em> Intelligence</strong>
+        <span>Research &middot; Engineering &middot; Analysis</span>
+      </div>
+    </div>
+    <div class="about-body">
+      <p>I work where data becomes a decision and a good idea needs engineering discipline to become useful.</p>
+      <p>My background brings together accounting and finance, data science, machine learning and blockchain analytics. That combination helps me approach technical problems with an understanding of both the underlying systems and the financial or operational outcomes they influence.</p>
+      <p>My work has included building data pipelines, developing anomaly-detection approaches, analysing on-chain activity and creating tools that make complex datasets easier to explore. I&rsquo;m particularly interested in reliable ML systems, model evaluation, inference, risk analytics and the practical use of AI in financial technology.</p>
+      <dl class="capability-list">
+        <div class="row"><dt>Evidence before assumption</dt><dd>Validate signals, understand data quality and make uncertainty visible.</dd></div>
+        <div class="row"><dt>Models with a purpose</dt><dd>Connect model performance to the decisions a system needs to support.</dd></div>
+        <div class="row"><dt>Engineering that lasts</dt><dd>Build reproducible workflows that can be inspected, tested and maintained.</dd></div>
+        <div class="row"><dt>Finance-aware analysis</dt><dd>Keep risk, controls and business impact in the frame.</dd></div>
+      </dl>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- Work -->
+<section class="section" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow section-label">Work</span>
+      <h2 id="work-title">Systems built from real analytical problems.</h2>
+      <p>A selection of applied work spanning blockchain analytics, anomaly detection and data products. Each project starts with a real analytical problem and ends with a system or insight that can be acted on.</p>
+    </div>
+
+    <article class="featured">
+      <div class="featured-content">
+        <span class="project-kicker">01 &middot; Featured &middot; Applied machine learning &middot; Risk</span>
+        <h3>Suspicious transaction detection</h3>
+        <p>A fraud and anomaly-detection approach for a noisy blockchain environment, designed around scarce labels, changing wallet behaviour and the cost of false positives. Anomaly scoring is separated from the final fraud decision.</p>
+        <p class="tool-line">PyTorch &middot; Isolation Forest &middot; Autoencoders &middot; Feature engineering</p>
+        <a class="project-link" href="https://github.com/rotimiakinrinde" target="_blank" rel="noreferrer">Explore related work <span aria-hidden="true">&#8599;</span></a>
+      </div>
+      <div class="featured-art">
+        <svg viewBox="0 0 520 310" role="img" aria-label="Illustrative anomaly detection scatter plot">
+          <g stroke="#2c405c" stroke-width="1.5"><path d="M48 25V265H490" fill="none"/><path d="M48 205H490M48 145H490M48 85H490" stroke-dasharray="3 7" fill="none"/></g>
+          <g fill="#27d5c0" opacity=".8"><circle cx="95" cy="190" r="5"/><circle cx="125" cy="158" r="5"/><circle cx="151" cy="202" r="5"/><circle cx="178" cy="142" r="5"/><circle cx="204" cy="176" r="5"/><circle cx="229" cy="121" r="5"/><circle cx="253" cy="166" r="5"/><circle cx="282" cy="142" r="5"/><circle cx="307" cy="184" r="5"/><circle cx="333" cy="111" r="5"/><circle cx="360" cy="157" r="5"/><circle cx="386" cy="132" r="5"/></g>
+          <g fill="#8f87ff"><circle cx="420" cy="48" r="7"/><circle cx="455" cy="92" r="7"/><circle cx="110" cy="63" r="7"/></g>
+          <g fill="none" stroke="#8f87ff" stroke-width="1.5"><circle cx="420" cy="48" r="17"/><circle cx="455" cy="92" r="17"/><circle cx="110" cy="63" r="17"/></g>
+          <g fill="#9fb0c7" font-size="11" font-family="ui-monospace,monospace" letter-spacing="1"><text x="48" y="294">BEHAVIOURAL FEATURES</text><text x="392" y="294">ANOMALY SCORE</text></g>
+        </svg>
+      </div>
+    </article>
+
+    <div class="work-index">
+      <article class="index-row">
+        <span class="index-num">02</span>
+        <div>
+          <span class="project-kicker">Blockchain intelligence &middot; Data engineering</span>
+          <h3>Do Whales Move the Market?</h3>
+          <a class="project-link" href="https://github.com/rotimiakinrinde" target="_blank" rel="noreferrer">Explore related work <span aria-hidden="true">&#8599;</span></a>
+        </div>
+        <div class="desc-wrap">
+          <p class="desc">An on-chain analytics workflow exploring how high-value Ethereum wallet activity relates to market movement. The analysis combines transaction-level data with market context to investigate whale behaviour.</p>
+          <p class="tool-line">Python &middot; Dune Analytics &middot; CoinGecko API &middot; On-chain data</p>
+        </div>
+      </article>
+      <article class="index-row">
+        <span class="index-num">03</span>
+        <div>
+          <span class="project-kicker">Data product &middot; DeFi infrastructure</span>
+          <h3>Uniswap pool discovery</h3>
+          <a class="project-link" href="https://github.com/rotimiakinrinde" target="_blank" rel="noreferrer">Explore related work <span aria-hidden="true">&#8599;</span></a>
+        </div>
+        <div class="desc-wrap">
+          <p class="desc">A Streamlit application for discovering and analysing Uniswap liquidity pools, combining pool data, protocol metadata and persistent local storage. Concurrent requests and caching help manage API limits while exploring large pool datasets.</p>
+          <p class="tool-line">Streamlit &middot; SQLite &middot; DefiLlama API &middot; Python</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow section-label">Experience</span>
+      <h2 id="experience-title">Where I&rsquo;ve worked.</h2>
+      <p>Each role is an entry in the same ledger. Select a ticket to read more about the work.</p>
+    </div>
+    <div class="rail-scroll">
+      <div class="rail" aria-label="Career timeline">
+        <button class="ticket active" type="button" data-role="analytics" aria-pressed="true">
+          <span class="t-meta"><span>ENTRY 01</span><span>SEPT 2024 &mdash; PRESENT</span></span>
+          <strong>Data Engineer</strong><b>Analytics Sage</b>
+          <small>ON-CHAIN INTELLIGENCE<br>DEFI DATA</small>
+        </button>
+        <button class="ticket" type="button" data-role="isg" aria-pressed="false">
+          <span class="t-meta"><span>ENTRY 02</span><span>NOV 2023 &mdash; APR 2026</span></span>
+          <strong>Data Scientist</strong><b>ISG, UK</b>
+          <small>MOBILITY<br>GEOSPATIAL ANALYTICS</small>
+        </button>
+        <button class="ticket" type="button" data-role="tenalytics" aria-pressed="false">
+          <span class="t-meta"><span>ENTRY 03</span><span>FEB 2021 &mdash; AUG 2024</span></span>
+          <strong>Finance Analyst</strong><b>10Alytics, Canada</b>
+          <small>FINANCIAL ANALYSIS<br>REPORTING</small>
+        </button>
+        <button class="ticket" type="button" data-role="emconsult" aria-pressed="false">
+          <span class="t-meta"><span>ENTRY 04</span><span>2018 &mdash; 2024</span></span>
+          <strong>Accounting &amp; Finance</strong><b>EM Consult</b>
+          <small>ACCOUNTING<br>FINANCIAL CONTROLS</small>
+        </button>
+      </div>
+    </div>
+    <div class="exp-detail" aria-live="polite">
+      <div>
+        <span class="eyebrow" style="margin-bottom:0">Selected experience</span>
+        <h3 id="experience-detail-title">Data Engineer <span>&middot; Analytics Sage</span></h3>
+        <p class="meta" id="experience-detail-meta">Blockchain analytics &middot; Sept 2024 &mdash; Present</p>
+      </div>
+      <ul id="experience-detail-points">
+        <li>Analyse blockchain and DeFi datasets to investigate wallet behaviour and transaction activity.</li>
+        <li>Build analytical workflows that turn on-chain data into actionable intelligence.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section" id="skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow section-label">Skills</span>
+      <h2 id="skills-title">A cross-functional toolkit.</h2>
+      <p>Spanning model development, data infrastructure and financial decision support.</p>
+    </div>
+    <dl class="skills-list">
+      <div class="row"><dt>AI &amp; machine learning</dt><dd>PyTorch, Transformers, JAX, NumPy, SciPy and MLflow.</dd></div>
+      <div class="row"><dt>Inference &amp; model systems</dt><dd>vLLM, SGLang, llama.cpp, Tokenizers and Docker.</dd></div>
+      <div class="row"><dt>Data science &amp; engineering</dt><dd>Python, SQL, Pandas, Spark, Snowflake and Databricks.</dd></div>
+      <div class="row"><dt>Blockchain analytics</dt><dd>Dune Analytics, CoinGecko, DefiLlama, Ethereum and DeFi data.</dd></div>
+      <div class="row"><dt>Financial analytics</dt><dd>Financial modelling, risk scoring, audit analytics and Power BI.</dd></div>
+      <div class="row"><dt>Data products &amp; visualisation</dt><dd>Streamlit, SQLite, Matplotlib, Git and Power BI.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <span class="eyebrow section-label">Contact</span>
+    <div class="contact-grid">
+    <div class="contact-copy">
+      <h2 id="contact-title">Let&rsquo;s build something.</h2>
+      <p>Open to specialist opportunities, technical collaborations and projects across AI/ML engineering, data science, financial analytics, risk and fraud detection, and blockchain intelligence.</p>
+      <div class="contact-links">
+        <a href="mailto:akinrinderotimid@gmail.com"><strong>Email</strong><span>akinrinderotimid@gmail.com &#8599;</span></a>
+        <a class="contact-single" href="https://github.com/rotimiakinrinde" target="_blank" rel="noreferrer">GitHub &middot; Rotimi Akinrinde</a>
+        <a class="contact-single" href="https://www.linkedin.com/in/rotimi-akinrinde-/" target="_blank" rel="noreferrer">LinkedIn &middot; Rotimi Akinrinde</a>
+      </div>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <div class="form-row">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="message-field">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" required maxlength="5000" aria-describedby="message-counter"></textarea>
+        <span class="char-counter" id="message-counter">0 / 5,000</span>
+      </div>
+      <div class="form-foot">
+        <button class="button button-primary" type="submit">Send message</button>
+      </div>
+    </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap footer">
+  <span>&copy; <span id="year">2026</span> Rotimi Akinrinde.</span>
+  <span class="version-line">Audited in ink. Built in light. Prefer it in words? <a href="index.html">Read the Ledger</a></span>
+  <span>AI / Data / Financial Technology</span>
+  <button class="replay-entrance" id="replay-entrance" type="button">Replay entrance</button>
+  <a href="#top">Back to top &#8593;</a>
+</footer>
+
+<script>
+(function () {
+  /* Animated hero: the original dot-terrain point cloud in
+     perspective, reshaping slowly, with a gentle cursor camera tilt
+     and water-like stir, in the locked Current teal/indigo ramp.
+     Light mode inverts the same terrain on a soft blue-grey
+     ground, quietened behind the copy for readability; layout and motion never change. Canvas redraws are throttled to
+     ~30fps, pause offscreen / hidden tab, and prefers-reduced-motion
+     keeps everything fully static. */
+  var canvas = document.getElementById('dotfield');
+  var heroEl = document.querySelector('.hero');
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var finePointer = window.matchMedia('(pointer: fine)');
+  var heroW = 0, heroH = 0, tSec = 0;
+
+  function resizeCanvas() {
+    if (!canvas || !heroEl) return;
+    var w = heroEl.clientWidth, h = heroEl.clientHeight;
+    if (!w || !h) return;
+    heroW = w; heroH = h;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var cw = Math.round(w * dpr), ch = Math.round(h * dpr);
+    if (canvas.width !== cw || canvas.height !== ch) {
+      canvas.width = cw; canvas.height = ch;
+    }
+  }
+
+  function drawDots() {
+    if (!canvas || !canvas.getContext || !heroEl) return;
+    resizeCanvas();
+    var w = heroW, h = heroH;
+    if (!w || !h) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var ctx = canvas.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    var lightMode = document.documentElement.getAttribute('data-theme') === 'light';
+    /* Animated 3D dot-terrain point cloud, as in
+       the reference. Rows recede in perspective toward a horizon,
+       sine/noise height displaces each point, crests render brighter
+       teal and larger, troughs sink to deep indigo with very sparse
+       warm specks only in the deepest hollows. The densest band sits
+       mid-hero and fades toward top and bottom; phase is slow, so the
+       terrain fully reshapes over roughly 10-30 seconds. A gentle
+       global camera tilt follows the cursor (left/right shifts the
+       phase and tilt, up/down swells or settles the terrain), lerped
+       and subtle, on top of a faint local stir. */
+    var mobile = w < 640;
+    var cols = Math.max(44, Math.min(mobile ? 64 : 108, Math.round(w / (mobile ? 11 : 14))));
+    var rows = mobile ? 30 : 44;
+    var swellAmp = 1 - camY * 0.20; /* cursor up = rising swell */
+    var phase = tSec * 0.16 + phaseShift * 2.2 + camX * 0.55;
+    for (var j = 0; j < rows; j++) {
+      var depth = j / (rows - 1); /* 0 = horizon, 1 = foreground */
+      var persp = Math.pow(depth, 1.55);
+      var baseY = h * (0.16 + 0.86 * persp) + camY * depth * 12;
+      var spread = w * (0.86 + 0.62 * depth);
+      var envelope = Math.pow(Math.sin(Math.PI * Math.min(1, Math.max(0, depth))), 0.65);
+      var amp = (10 + 54 * depth) * swellAmp;
+      for (var i = 0; i < cols; i++) {
+        var u = cols === 1 ? 0.5 : i / (cols - 1);
+        var X = (u - 0.5) * 6.4;
+        var Z = depth * 4.6;
+        var hgt = (Math.sin(X * 1.35 + phase * 2.0 + Math.sin(Z * 0.9 - phase * 1.3) * 1.25) * 0.55
+          + Math.sin(Z * 1.75 - phase * 1.6 + X * 0.55) * 0.35
+          + Math.sin((X + Z) * 2.3 + phase * 1.1) * 0.18) / 1.08;
+        var sx = w / 2 + (u - 0.5) * spread + camX * (depth - 0.45) * 34;
+        var sy = baseY - hgt * amp;
+        if (sx < -8 || sx > w + 8 || sy < -8 || sy > h + 8) continue;
+        waterDisp(sx, sy);
+        var crest = Math.max(0, hgt), trough = Math.max(0, -hgt);
+        /* Height colour, locked Current teal/indigo ramp. Dark mode:
+           deep indigo troughs rising to bright teal crests. Light mode
+           inverts: dark navy troughs and indigo mids rising to
+           saturated teal crests on the blue-grey hero ground. */
+        var cr, cg, cb, speckRGB;
+        if (hgt < 0) {
+          if (lightMode) { cr = 49 - 39 * trough; cg = 46 - 26 * trough; cb = 180 - 132 * trough; }
+          else { var k1 = 1 - trough; cr = 62 + 81 * k1; cg = 78 + 57 * k1; cb = 128 + 127 * k1; }
+        } else {
+          var k2 = Math.min(1, crest * 1.5);
+          if (lightMode) { cr = 49 - 43 * k2; cg = 46 + 59 * k2; cb = 180 - 88 * k2; }
+          else { cr = 143 - 104 * k2; cg = 135 + 78 * k2; cb = 255 - 63 * k2; }
+        }
+        speckRGB = lightMode ? [190,60,80] : [244,114,150];
+        var seed = Math.sin(i * 127.1 + j * 311.7) * 43758.5453;
+        var rnd = seed - Math.floor(seed);
+        var deepSpeck = hgt < -0.72 && rnd < 0.07;
+        if (deepSpeck) { cr = speckRGB[0]; cg = speckRGB[1]; cb = speckRGB[2]; }
+        var textFade = lightMode ? 0.72 + 0.28 * u : 0.52 + 0.48 * u; /* quieter behind the headline */
+        /* Light mode readability mask: dots directly behind the headline /
+           intro / stats column (and, more lightly, behind the lab panel)
+           are softened in opacity and size so copy never fights the wave,
+           while the terrain stays clearly visible and animated at the
+           edges, between the columns and along the lower band. The CSS
+           scrim above the canvas veils what remains. On stacked layouts
+           the mask follows the text block on top, lab panel below.
+           Dark mode is unchanged. */
+        var quiet = 1;
+        if (lightMode) {
+          var nx = sx / w, ny = sy / h, mA, mB;
+          if (w > 920) {
+            mA = Math.exp(-(Math.pow((nx - 0.29) / 0.33, 2) + Math.pow((ny - 0.47) / 0.5, 2)));
+            mB = Math.exp(-(Math.pow((nx - 0.8) / 0.26, 2) + Math.pow((ny - 0.46) / 0.44, 2)));
+            quiet = Math.max(0.34, 1 - 0.62 * mA - 0.34 * mB);
+          } else {
+            mA = Math.exp(-(Math.pow((nx - 0.5) / 0.56, 2) + Math.pow((ny - 0.27) / 0.32, 2)));
+            mB = Math.exp(-(Math.pow((nx - 0.5) / 0.52, 2) + Math.pow((ny - 0.79) / 0.3, 2)));
+            quiet = Math.max(0.34, 1 - 0.62 * mA - 0.34 * mB);
+          }
+        }
+        var alpha = lightMode
+          ? (0.36 + crest * 0.5 + trough * 0.32 + (deepSpeck ? 0.26 : 0)) * (0.45 + 0.55 * envelope) * textFade * quiet * (1 + disp.swell * 0.5)
+          : (0.10 + crest * 0.55 + (deepSpeck ? 0.34 : 0)) * envelope * textFade * (1 + disp.swell * 0.5);
+        alpha = Math.max(0.015, Math.min(lightMode ? 0.84 : 0.78, alpha));
+        var r = (0.65 + depth * 1.55) * (0.72 + crest * 0.95) * (1 + disp.swell * 0.35) * (lightMode ? 1.18 * (0.78 + 0.22 * quiet) : 1);
+        ctx.beginPath();
+        ctx.arc(sx + disp.x * 0.4, sy + disp.y * 0.4, r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(' + Math.round(cr) + ',' + Math.round(cg) + ',' + Math.round(cb) + ',' + alpha.toFixed(3) + ')';
+        ctx.fill();
+      }
+    }
+  }
+
+  /* Water physics: the cursor stirs the background like a surface.
+     Sideways movement pushes a wave sideways; up/down movement swells
+     (up = rising swell, down = receding) and ripples outward with
+     ocean-like rhythm. Ripples propagate from the cursor, ease and
+     decay; idle settles back to the gentle ambient wave. */
+  var ptrX = -9999, ptrY = -9999, velX = 0, velY = 0, phaseShift = 0;
+  var ripples = [], lastSpawn = 0, lastMoveT = 0, lastMoveX = 0, lastMoveY = 0;
+  var camX = 0, camY = 0, camTX = 0, camTY = 0; /* terrain camera tilt */
+  var disp = {x: 0, y: 0, swell: 0};
+  function waterDisp(x, y) {
+    disp.x = 0; disp.y = 0; disp.swell = 0;
+    if (reducedMotion.matches) return;
+    var speed = Math.sqrt(velX * velX + velY * velY);
+    if (speed > 8) {
+      /* local wake: points near the cursor are pushed along its travel,
+         swelling when it moves up/forward, receding moving down/back */
+      var dx = x - ptrX, dy = y - ptrY;
+      var g = Math.exp(-(dx * dx + dy * dy) / 45000); /* sigma ~150px */
+      if (g > 0.003) {
+        var amp = g * Math.min(14, speed * 0.016);
+        disp.x += (velX / speed) * amp;
+        disp.y += (velY / speed) * amp;
+        disp.swell += g * Math.max(-1, Math.min(1, -velY / 480)) * 0.4;
+      }
+    }
+    for (var i = 0; i < ripples.length; i++) {
+      var r = ripples[i];
+      var age = tSec - r.t0;
+      if (age < 0 || age > 2.4) continue;
+      var rx = x - r.x, ry = y - r.y;
+      var dist = Math.sqrt(rx * rx + ry * ry) || 1;
+      var radius = 36 + age * 300; /* wavefront travelling outward */
+      var band = Math.exp(-Math.pow(dist - radius, 2) / 6050); /* sigma ~55px */
+      if (band < 0.004) continue;
+      var decay = Math.exp(-age * 1.5) * r.strength;
+      var a = band * decay * 11;
+      /* direction: outward from the stir point, bent along cursor travel */
+      disp.x += ((rx / dist) * 0.65 + r.dirX * 0.55) * a;
+      disp.y += ((ry / dist) * 0.65 + r.dirY * 0.55) * a;
+      disp.swell += band * decay * (0.2 + 0.3 * r.swell);
+    }
+  }
+  function spawnRipple(x, y) {
+    var speed = Math.sqrt(velX * velX + velY * velY);
+    if (speed < 150 || tSec - lastSpawn < 0.11) return;
+    lastSpawn = tSec;
+    ripples.push({
+      x: x, y: y, t0: tSec,
+      dirX: velX / speed, dirY: velY / speed,
+      strength: Math.min(1, speed / 720),
+      swell: Math.max(-1, Math.min(1, -velY / 520))
+    });
+    if (ripples.length > 10) ripples.shift();
+  }
+  /* Pointer parallax + glow (desktop fine pointers only) */
+  var parTX = 0, parTY = 0, parX = 0, parY = 0;
+  var glowTX = 0, glowTY = 0, glowX = 0, glowY = 0, glowInit = false;
+  if (heroEl) {
+    heroEl.addEventListener('pointermove', function (e) {
+      if (!finePointer.matches || reducedMotion.matches) return;
+      var rect = heroEl.getBoundingClientRect();
+      var nx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+      var ny = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+      parTX = -nx * 7; parTY = -ny * 5;
+      camTX = nx; camTY = ny;
+      glowTX = e.clientX - rect.left; glowTY = e.clientY - rect.top;
+      ptrX = glowTX; ptrY = glowTY;
+      var nowMs = performance.now();
+      if (lastMoveT) {
+        var dtm = Math.max(8, nowMs - lastMoveT) / 1000;
+        var ivx = Math.max(-1300, Math.min(1300, (ptrX - lastMoveX) / dtm));
+        var ivy = Math.max(-1300, Math.min(1300, (ptrY - lastMoveY) / dtm));
+        velX += (ivx - velX) * 0.38; /* smoothed, no jitter */
+        velY += (ivy - velY) * 0.38;
+      }
+      lastMoveT = nowMs; lastMoveX = ptrX; lastMoveY = ptrY;
+      spawnRipple(ptrX, ptrY);
+      if (!glowInit) { glowX = glowTX; glowY = glowTY; glowInit = true; }
+      heroEl.classList.add('pointer-active');
+    });
+    heroEl.addEventListener('pointerleave', function () {
+      parTX = 0; parTY = 0;
+      camTX = 0; camTY = 0;
+      lastMoveT = 0;
+      heroEl.classList.remove('pointer-active');
+    });
+  }
+
+  /* Animation loop: throttled, paused offscreen / hidden / reduced */
+  var rafId = null, lastFrame = 0, heroVisible = true;
+  function frame(now) {
+    rafId = requestAnimationFrame(frame);
+    if (now - lastFrame < 33) return;
+    var dt = Math.min(0.1, (now - lastFrame) / 1000 || 0.033);
+    lastFrame = now;
+    tSec += dt;
+    var decayV = Math.exp(-dt * 2.1); /* idle settles to ambient */
+    velX *= decayV; velY *= decayV;
+    phaseShift += velX * dt * 0.00045; /* sideways stir drags the wave */
+    ripples = ripples.filter(function (r) { return tSec - r.t0 < 2.4; });
+    var k = 1 - Math.exp(-dt * 4.5); /* frame-rate independent lerp */
+    parX += (parTX - parX) * k;
+    parY += (parTY - parY) * k;
+    var kc = 1 - Math.exp(-dt * 2.4);
+    camX += (camTX - camX) * kc;
+    camY += (camTY - camY) * kc;
+    glowX += (glowTX - glowX) * k;
+    glowY += (glowTY - glowY) * k;
+    if (heroEl) {
+      heroEl.style.setProperty('--par-x', parX.toFixed(2) + 'px');
+      heroEl.style.setProperty('--par-y', parY.toFixed(2) + 'px');
+      if (glowInit) {
+        heroEl.style.setProperty('--gx', glowX.toFixed(1) + 'px');
+        heroEl.style.setProperty('--gy', glowY.toFixed(1) + 'px');
+      }
+    }
+    drawDots();
+  }
+  function updateLoop() {
+    var shouldRun = !reducedMotion.matches && heroVisible && !document.hidden;
+    if (shouldRun && rafId === null) {
+      lastFrame = performance.now();
+      rafId = requestAnimationFrame(frame);
+    } else if (!shouldRun && rafId !== null) {
+      cancelAnimationFrame(rafId);
+      rafId = null;
+    }
+  }
+  if (heroEl && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      heroVisible = entries[0].isIntersecting;
+      updateLoop();
+    }, {threshold: 0.02}).observe(heroEl);
+  }
+  document.addEventListener('visibilitychange', updateLoop);
+  function onReducedChange() {
+    if (reducedMotion.matches && heroEl) {
+      parTX = parTY = parX = parY = 0;
+      heroEl.style.setProperty('--par-x', '0px');
+      heroEl.style.setProperty('--par-y', '0px');
+      heroEl.classList.remove('pointer-active');
+      velX = velY = 0; ripples = [];
+      camX = camY = camTX = camTY = 0;
+    }
+    updateLoop();
+    drawDots(); /* one static frame */
+  }
+  if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', onReducedChange);
+  else if (reducedMotion.addListener) reducedMotion.addListener(onReducedChange);
+
+  /* Browser chrome tint follows the theme */
+  function syncThemeMeta() {
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (!meta) return;
+    meta.setAttribute('content', document.documentElement.getAttribute('data-theme') === 'light' ? '#e8eff7' : '#0d1626');
+  }
+  updateLoop();
+  var resizeTimer;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(drawDots, 120);
+  });
+
+  /* Experience tickets -> detail panel */
+  var roleData = {
+    analytics: {title: 'Data Engineer', org: 'Analytics Sage', meta: 'Blockchain analytics \u00b7 Sept 2024 \u2014 Present', points: ['Analyse blockchain and DeFi datasets to investigate wallet behaviour and transaction activity.', 'Build analytical workflows that turn on-chain data into actionable intelligence.']},
+    isg: {title: 'Data Scientist', org: 'ISG, UK', meta: 'Data science \u00b7 Nov 2023 \u2014 Apr 2026', points: ['Applied data science methods to complex datasets, including mobility and geospatial data.', 'Used analytical workflows to support interpretation of movement patterns and operational questions.']},
+    tenalytics: {title: 'Finance Analyst', org: '10Alytics, Canada', meta: 'Financial analysis \u00b7 Feb 2021 \u2014 Aug 2024', points: ['Worked across financial analysis, data interpretation and analytical reporting.', 'Applied financial and data skills to make business information clearer and more decision-ready.']},
+    emconsult: {title: 'Accounting & Finance', org: 'EM Consult', meta: 'Accounting and finance \u00b7 2018 \u2014 2024', points: ['Built a foundation in accounting and finance that informs later work in financial analytics and risk.', 'Developed familiarity with financial records, reporting discipline and control-oriented thinking.']}
+  };
+  document.querySelectorAll('.ticket').forEach(function (card) {
+    card.addEventListener('click', function () {
+      var item = roleData[card.getAttribute('data-role')];
+      if (!item) return;
+      document.querySelectorAll('.ticket').forEach(function (c) {
+        var active = c === card;
+        c.classList.toggle('active', active);
+        c.setAttribute('aria-pressed', String(active));
+      });
+      document.getElementById('experience-detail-title').innerHTML = item.title + ' <span>\u00b7 ' + item.org + '</span>';
+      document.getElementById('experience-detail-meta').textContent = item.meta;
+      document.getElementById('experience-detail-points').innerHTML = item.points.map(function (point) { return '<li>' + point + '</li>'; }).join('');
+    });
+  });
+
+  /* Message character counter (5,000 max) */
+  var messageInput = document.getElementById('contact-message');
+  var messageCounter = document.getElementById('message-counter');
+  function updateMessageCounter() {
+    if (!messageInput || !messageCounter) return;
+    messageCounter.textContent = messageInput.value.length.toLocaleString('en-GB') + ' / 5,000';
+  }
+  if (messageInput && messageCounter) {
+    messageInput.addEventListener('input', updateMessageCounter);
+    updateMessageCounter();
+  }
+
+  /* Contact form -> mailto */
+  var form = document.getElementById('contact-form');
+  if (form) form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var data = new FormData(form);
+    var name = String(data.get('name') || '').trim();
+    var email = String(data.get('email') || '').trim();
+    var message = String(data.get('message') || '').trim();
+    var subject = encodeURIComponent('Portfolio enquiry from ' + name);
+    var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+    window.location.href = 'mailto:akinrinderotimid@gmail.com?subject=' + subject + '&body=' + body;
+  });
+
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  /* Theme toggle: sun in dark mode, moon in light; choice persists */
+  var themeToggle = document.getElementById('theme-toggle');
+  function applyTheme(theme, save) {
+    document.documentElement.setAttribute('data-theme', theme);
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-label', theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
+      themeToggle.setAttribute('aria-pressed', String(theme === 'light'));
+    }
+    syncThemeMeta();
+    if (save) { try { localStorage.setItem('portfolio-theme', theme); } catch (e) {} }
+    drawDots();
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark', false);
+  if (themeToggle) themeToggle.addEventListener('click', function () {
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light', true);
+  });
+
+  /* Mobile nav */
+  var menu = document.querySelector('.menu-btn');
+  var nav = document.querySelector('.nav-links');
+  if (menu && nav) {
+    menu.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      menu.setAttribute('aria-expanded', String(open));
+      menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      menu.textContent = open ? '\u00d7' : '\u2630';
+    });
+    nav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        nav.classList.remove('open');
+        menu.setAttribute('aria-expanded', 'false');
+        menu.setAttribute('aria-label', 'Open navigation');
+        menu.textContent = '\u2630';
+      });
+    });
+  }
+
+  /* Scrollspy */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          links.forEach(function (link) {
+            if (link.getAttribute('href') === '#' + entry.target.id) link.setAttribute('aria-current', 'location');
+            else link.removeAttribute('aria-current');
+          });
+        }
+      });
+    }, {rootMargin: '-35% 0px -55% 0px'});
+    sections.forEach(function (section) { observer.observe(section); });
+  }
+})();
+</script>
+<script>
+(function () {
+  /* Lights up — the studio entrance. Plays on load in this
+     preview, and when arriving from The Ledger via ?enter=studio
+     (that parameter is cleaned from the URL straight away, so
+     a refresh or shared link does not replay it out of context
+     in the final two-page site). The footer replays it.
+     Click or any key skips; reduced motion skips entirely. */
+  var overlay = document.getElementById('studio-lights');
+  var replay = document.getElementById('replay-entrance');
+  if (!overlay) return;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var timer = null;
+
+  try {
+    var params = new URLSearchParams(window.location.search);
+    if (params.get('enter') === 'studio') {
+      params.delete('enter');
+      var qs = params.toString();
+      window.history.replaceState(null, '', window.location.pathname + (qs ? '?' + qs : '') + window.location.hash);
+    }
+  } catch (e) {}
+
+  function finish() {
+    overlay.classList.remove('playing');
+    overlay.classList.add('done');
+    document.body.classList.remove('entrance-locked', 'entrance-lights');
+    document.removeEventListener('keydown', skip, true);
+    if (timer) { clearTimeout(timer); timer = null; }
+  }
+  function skip() {
+    overlay.classList.add('skipped');
+    finish();
+  }
+  function arm() {
+    document.body.classList.add('entrance-locked', 'entrance-lights');
+    document.addEventListener('keydown', skip, true);
+    if (timer) clearTimeout(timer);
+    timer = setTimeout(finish, 1850);
+  }
+  function play() {
+    if (reduced.matches) { finish(); return; }
+    overlay.classList.remove('done', 'skipped', 'playing');
+    document.body.classList.remove('entrance-lights');
+    void overlay.offsetWidth; /* restart the CSS animations */
+    overlay.classList.add('playing');
+    arm();
+  }
+  function playFromTop() {
+    var root = document.documentElement;
+    var prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    root.style.scrollBehavior = prev;
+    play();
+  }
+
+  overlay.addEventListener('click', skip);
+  if (replay) replay.addEventListener('click', playFromTop);
+
+  if (reduced.matches) finish();
+  else arm(); /* markup already carries .playing, so no flash */
+})();
+</script>
+</body>
+</html>
